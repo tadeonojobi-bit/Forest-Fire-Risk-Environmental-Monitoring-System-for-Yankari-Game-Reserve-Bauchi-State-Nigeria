@@ -141,3 +141,17 @@ my_map.png / my_map_ndvi.png, my_map_ndmi.png and my_map_ndwi.png, each with a c
 
 *Limitation*
 This is a single date, 30 m resolution, and one polygon, so it shows the average condition of the whole reserve and hides variation inside it. Without field data or fire records for the same date, I cannot say that low NDMI means higher fire risk, only that it matches that expectation.
+
+**Week 13:** Batch processing
+
+- paths_demo.py: checks the input folder and creates the output folder using pathlib.
+- batch_convert.py: converts every facility CSV in a folder into a GeoPackage of points (EPSG:32631) and logs each file. Outputs: batch_summary.csv, batch_run.log.
+- my_batch.py: summarises fire-weather indicators (mean temperature, minimum humidity, low-humidity days, windy days, dry and windy days) for every NASA POWER weather file in a folder, one row per file, and logs each run. Outputs: my_batch_summary.csv, my_batch_run.log.
+
+*What broke*
+- egbeda.csv failed in three runs with "missing columns: ['latitude', 'longitude']" because [what you changed for the Egbeda fix]. After the fix the log shows "Converted egbeda.csv: 15 points".
+- In my_batch.py, yankari_bad.csv is a deliberate failure (RH2M renamed to RH). The log shows "missing columns: ['RH2M']" and the other files still ran.
+- yankari_point2.csv first failed with "Expected 7 fields in line 4, saw 9" because the raw NASA download has header lines above the table. I removed them by hand.
+
+*Limits*
+Dry and windy days uses my own thresholds (humidity below 25%, wind above 4 m/s), not an official fire danger index.

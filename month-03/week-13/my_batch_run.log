@@ -1,0 +1,22 @@
+2026-12-03 23:45:33,248 ERROR Input folder not found: C:\Users\tadeo\Downloads\GeoDev_Lab\Geoclean_New\Forest-Fire-Risk-Environmental-Monitoring-System-for-Yankari-Game-Reserve-Bauchi-State-Nigeria\Starterdata\raw\yankari_weather
+2026-12-03 23:51:11,795 INFO Found 8 files in C:\Users\tadeo\Downloads\GeoDev_Lab\Forest-Fire-Risk-Environmental-Monitoring-System-for-Yankari-Game-Reserve-Bauchi-State-Nigeria_old
+2026-12-03 23:51:11,799 ERROR Failed on Climate.csv: Expected 7 fields in line 4, saw 9
+2026-12-03 23:51:11,827 INFO Summarised ClimateData.csv: 90 days
+2026-12-03 23:51:11,830 ERROR Failed on Placeholder.csv: missing columns: ['DOY', 'RH2M', 'T2M', 'WS2M', 'YEAR']
+2026-12-03 23:51:11,832 ERROR Failed on POWER_Point_Daily_20251201_20260228_009d83N_010d49E_LST.csv: Expected 7 fields in line 4, saw 9
+2026-12-03 23:51:11,834 ERROR Failed on Wards.csv: missing columns: ['DOY', 'RH2M', 'T2M', 'WS2M', 'YEAR']
+2026-12-03 23:51:11,836 ERROR Failed on yankari_bad.csv: missing columns: ['RH2M']
+2026-12-03 23:51:11,844 INFO Summarised yankari_point1.csv: 90 days
+2026-12-03 23:51:11,846 ERROR Failed on yankari_point2.csv: Expected 7 fields in line 4, saw 9
+2026-12-04 00:01:20,655 INFO Found 3 files in C:\Users\tadeo\Downloads\GeoDev_Lab\Geoclean_New\Forest-Fire-Risk-Environmental-Monitoring-System-for-Yankari-Game-Reserve-Bauchi-State-Nigeria\month-03\week-13\yankari_weather
+2026-12-04 00:01:20,669 ERROR Failed on yankari_bad.csv: missing columns: ['RH2M']
+2026-12-04 00:01:20,696 INFO Summarised yankari_point1.csv: 90 days
+2026-12-04 00:01:20,698 ERROR Failed on yankari_point2.csv: Expected 7 fields in line 4, saw 9
+2026-12-04 00:19:13,300 INFO Found 3 files in C:\Users\tadeo\Downloads\GeoDev_Lab\Geoclean_New\Forest-Fire-Risk-Environmental-Monitoring-System-for-Yankari-Game-Reserve-Bauchi-State-Nigeria\month-03\week-13\yankari_weather
+2026-12-04 00:19:13,315 ERROR Failed on yankari_bad.csv: missing columns: ['RH2M']
+2026-12-04 00:19:13,356 INFO Summarised yankari_point1.csv: 90 days
+2026-12-04 00:19:13,362 ERROR Failed on yankari_point2.csv: Expected 7 fields in line 4, saw 9
+2026-12-04 00:29:05,761 INFO Found 3 files in C:\Users\tadeo\Downloads\GeoDev_Lab\Geoclean_New\Forest-Fire-Risk-Environmental-Monitoring-System-for-Yankari-Game-Reserve-Bauchi-State-Nigeria\month-03\week-13\yankari_weather
+2026-12-04 00:29:05,773 ERROR Failed on yankari_bad.csv: missing columns: ['RH2M']
+2026-12-04 00:29:05,803 INFO Summarised yankari_point1.csv: 90 days
+2026-12-04 00:29:05,810 INFO Summarised yankari_point2.csv: 90 days
